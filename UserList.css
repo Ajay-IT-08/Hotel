@@ -1,0 +1,124 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+table{
+     
+    border-style: none;
+    border: hidden;
+    /* border-right: hidden; */
+ }
+
+ .parent-user{
+    display: flex;
+    justify-content:center;
+    /* align-items: end; */
+    height: 100vh;
+    width: 100vw;
+    background-image: url(./assets/img-hotel-2.jpg);
+    background-size: cover;
+    }
+
+ .child-user{
+    /* border: 1px solid; */
+    height: 95%;
+    width: 200%;
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+     
+    margin-left: 2%;
+     
+ }
+
+ .list{
+    /* border: 1px solid; */
+    height: 50%;
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* align-items: center; */
+    background-color:  rgba(233, 236, 236, 0.589);
+    box-shadow: 0px 0px 10px;
+    border-radius: 5px;
+    padding: 20px 20px;
+     
+ }
+
+ .user-name{
+    padding-bottom: 2%;
+    margin-top: 1%;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: whitesmoke;
+     
+ }
+ .star{
+   color: rgba(210, 226, 204, 0.795);
+   font-size: larger;
+ }
+
+ .Ul{
+    padding: 1%;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+ }
+
+ td{
+    padding: 20px 40px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.inp-ul{
+    display: flex;
+    justify-content: space-between;
+}
+
+.inp{
+    padding: 1%;
+}
+.inp-1{
+     width: 70%;
+     padding: 5px 20px;
+     border-radius: 5px;
+     box-shadow: 0px 0px 5px;
+     border-style: none;
+     background-color:  rgba(233, 236, 236, 0.589);
+     
+}
+.modify-btns{
+   display: flex;
+    gap: 10px;
+   
+}
+.insert-btn{
+    width:50%;
+    padding: 10px 20px;
+    border-radius: 5px; 
+    background-color: green;
+    color: bisque;
+    border-style: none;
+}
+.delet-btn{
+    width: 50%;
+    padding: 10px 20px;
+    border-radius: 5px;
+    background-color: rgb(214, 37, 82);
+    color: bisque;
+    border-style: none;
+}
+.insert-btn:hover{
+   background-color: aliceblue;
+   color: black;
+   cursor: pointer;
+}
+
+.delet-btn:hover{
+   background-color: aliceblue;
+   color: black;
+   cursor: pointer;
+}
+
+  
+
+ 

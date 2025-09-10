@@ -1,0 +1,109 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+.parent-nave{
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+    background-image: url(../assets/cartoon-img0.jpg);
+    background-size: cover;
+}
+.child-nave{
+    border: 1px solid;
+    height: 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgba(30, 30, 53, 0.678);
+    color: aliceblue;
+    border: none;
+}
+ul{
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    padding-right: 10px;
+    cursor: pointer;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding: 5px 20px;
+}
+.li-1{
+    color: antiquewhite;
+    text-shadow: 0px 0px 10px goldenrod;
+    font-family: cursive;
+    font-weight: 300;
+}
+ .li-1:hover{
+    background-color: aliceblue;
+    padding: 5px 10px;
+    border-radius: 4px;
+    color: black;
+ }
+ 
+
+.hd-nave{
+    padding-left: 20px;
+    font-family: cursive;
+}
+
+.book-img1{
+     height: 90vh;
+    width: 100%;
+      
+}
+
+.hd-bk{
+  text-align: center;
+  padding: 40px;
+  color: rgba(18, 17, 31, 0.616);
+  text-shadow: 1px 1px 10px rgb(24, 21, 21);
+}
+.parent-room1{
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+    gap: 20px;
+    height: 100vh;
+
+}
+.room1{
+   border: 1px solid;
+    height: 45vh;
+    width: 20vw;
+    background-color: rgba(30, 30, 53, 0.678);
+    color: aliceblue;
+    font-family: monospace;
+    border-radius: 5px;
+    
+}
+ .btn-1{
+    width: 30%;
+    padding: 5px;
+    border-radius: 5px;
+    background-color: goldenrod;
+    font-style: italic;
+    margin-left: 10px;
+    border: none;
+    cursor: pointer;
+ }
+ .btn-1:hover{
+    background-color: aquamarine;
+ }
+ .name{
+    margin-top: 5px;
+    margin-bottom: 10px;
+    padding-left: 10px;
+ }
+ .price{
+    padding-left: 10px;
+ }
+.card-img{
+    width: 100%;
+    background-color: rgba(30, 30, 53, 0.678);
+    border-radius: 5px;
+    padding-bottom: 2px;
+    margin-bottom: 20px;
+}
+ 

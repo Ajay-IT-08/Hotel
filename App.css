@@ -1,0 +1,24 @@
+ *{
+    margin: 0px;
+    padding: 0px;
+ }
+
+ 
+ /* .app-parent{ 
+  background-image: url(./assets/img-hotel-2.jpg);
+  background-size: cover;
+  } */
+ .nav{
+    
+   width: 20%;
+ }
+
+ .routes{
+  width: 115vw;
+  /* border: 2px solid; */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+ }
+
+ 

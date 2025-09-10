@@ -1,0 +1,120 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    overflow-y: hidden;
+}
+
+.res{
+    color: rgba(226, 216, 216, 0.795);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+     text-align: center;
+     padding-right: 55%;
+     padding-top: 1%;
+     text-decoration: underline;
+}
+ 
+ .booking-parent{ 
+  background-image: url(./assets/img-hotel-2.jpg);
+  background-size: cover;
+  height: 100vh;
+  }
+.book-child{
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5%;
+    flex-wrap: wrap;
+    padding-top: 1%;
+ 
+
+}
+.main-child-1{
+    width: 30%;
+    padding: 15px; 
+    display: flex;
+    flex-direction: column;
+    border-radius: 2%;
+    background-color: rgb(173, 167, 167);
+    border-radius: 10px;
+     
+}
+
+.main-child-2{
+    border-radius: 10px;
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+    background-color: rgb(173, 167, 167);
+}
+
+.h-1{
+background-color: rgb(0, 0, 255);
+color: whitesmoke;
+padding: 2%;
+text-align: center;
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+border-radius: 5px;
+}
+
+.inp-b1{
+    padding: 2%;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(182, 171, 171);
+    color: rgb(26, 25, 23);
+}
+.inp-b1:hover{
+  background-color: rgb(212, 204, 201);
+  color: rgb(22, 20, 20);
+}
+ 
+
+.lab{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: rgba(32, 26, 26, 0.829);
+}
+.inp-b1::placeholder{
+    color: rgba(58, 55, 54, 0.685) ;
+}
+ 
+select{
+    color: rgb(211, 206, 204);
+}
+
+.btn-book{
+  padding: 3%;
+  width: 50%;
+  background-color:rgb(34, 42, 117);
+  color: rgb(207, 191, 191);
+  border-radius: 5px;
+  border-style: none;
+  font-style: italic;
+}
+.btn-Exit{
+    padding: 6% 60%;
+    /* width: 100%; */
+    background-color:rgba(212, 28, 68, 0.849);
+    color: rgb(207, 191, 191);
+    border-radius: 5px;
+    border-style: none;
+    font-style: italic;
+    font-weight: 900;
+    /* text-align: center; */
+    display: flex;
+    /* flex-direction: column; */
+    justify-content: end;
+}
+.btn-ex{
+    width: 40%;
+    border-radius: 5px;
+   
+}
+.btn-Exit:hover{
+  background-color: rgb(206, 190, 190);
+  color: black;
+}
+.btn-book:hover{
+  background-color: aliceblue;
+  color: black;
+}
